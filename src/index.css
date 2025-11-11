@@ -1,0 +1,21 @@
+:root {
+    font-size: 1.2rem;
+    font-family: sans-serif;
+}
+
+#signup_signin {
+    margin: 0 auto;
+    padding-top: 10px;
+    background-color: var(--form-color);
+    border-radius: 10%;
+    align-items: center;
+    text-align: center;
+    width: 200px;
+    height: auto;
+}
+
+#signup_signin form * {
+    width: 100%;
+    display: block;
+    margin-top: 0.5em;
+}
